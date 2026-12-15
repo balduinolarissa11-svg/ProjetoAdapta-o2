@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes | Beauty Glam</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <a class="marca" href="dashboard.html">
+            <img src="../assets/logo.svg" alt="Logo Beauty Glam">
+            <span>Beauty Glam</span>
+        </a>
+
+        <div class="usuario">
+            <span>Olá, usuário ♡</span>
+            <a href="../index.html">Sair</a>
+        </div>
+    </header>
+
+    <div class="layout">
+
+        <aside class="menu-lateral">
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a class="ativo" href="clientes.html">Clientes</a>
+                <a href="produtos.html">Serviços</a>
+                <a href="estoque.html">Estoque</a>
+                <a href="financeiro.html">Financeiro</a>
+                <a href="sobre.html">Sobre</a>
+            </nav>
+        </aside>
+
+        <main class="conteudo">
+
+            <div class="titulo-pagina">
+                <div>
+                    <h1>♡ Clientes</h1>
+                    <p>Cadastro e consulta das clientes do salão.</p>
+                </div>
+            </div>
+
+            <section class="card formulario-card">
+
+                <h2>✧ Nova cliente</h2>
+
+                <form class="formulario-grade">
+
+                    <div class="campo campo-duplo">
+                        <label for="nome">Nome completo</label>
+                        <input id="nome" name="nome" type="text"
+                            placeholder="Digite o nome da cliente" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input id="telefone" name="telefone" type="tel"
+                            placeholder="(00) 00000-0000">
+                    </div>
+
+                    <div class="campo">
+                        <label for="nascimento">Data de nascimento</label>
+                        <input id="nascimento" name="nascimento" type="date">
+                    </div>
+
+                    <div class="campo campo-duplo">
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="email"
+                            placeholder="cliente@email.com">
+                    </div>
+
+                    <div class="campo">
+                        <label for="servico">Serviço preferido</label>
+                        <select id="servico">
+                            <option>Corte de cabelo</option>
+                            <option>Escova</option>
+                            <option>Coloração</option>
+                            <option>Manicure</option>
+                            <option>Pedicure</option>
+                            <option>Design de sobrancelha</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="profissional">Profissional</label>
+                        <input id="profissional"
+                            placeholder="Nome da profissional">
+                    </div>
+
+                    <div class="acoes-formulario campo-duplo">
+                        <button class="botao botao-principal" type="submit">
+                            ♡ Salvar cliente
+                        </button>
+
+                        <button class="botao botao-secundario" type="reset">
+                            Limpar
+                        </button>
+                    </div>
+
+                </form>
+
+            </section>
+
+            <section class="card tabela-card">
+
+                <div class="cabecalho-secao">
+                    <h2>✿ Clientes cadastradas</h2>
+
+                    <input class="pesquisa" type="search"
+                        placeholder="Pesquisar cliente">
+                </div>
+
+                <div class="tabela-responsiva">
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Telefone</th>
+                                <th>Serviço preferido</th>
+                                <th>Último atendimento</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Ana Souza</td>
+                                <td>(15) 99999-1111</td>
+                                <td>Escova</td>
+                                <td>12/11/2026</td>
+                                <td><span class="status ativo-status">Ativa</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Carla Lima</td>
+                                <td>(15) 99999-2222</td>
+                                <td>Manicure</td>
+                                <td>14/11/2026</td>
+                                <td><span class="status ativo-status">Ativa</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Mariana Alves</td>
+                                <td>(15) 3333-4444</td>
+                                <td>Coloração</td>
+                                <td>20/10/2026</td>
+                                <td><span class="status inativo-status">Inativa</span></td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Beauty Glam</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background:
+                radial-gradient(circle at 15% 20%, #ffffff 0 2%, transparent 2.5%),
+                radial-gradient(circle at 85% 75%, #ffffff 0 2%, transparent 2.5%),
+                linear-gradient(135deg, #fce8ef, #f5c8d9, #fbeaf0);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Decoração do fundo */
+
+        .decoracao {
+            position: absolute;
+            pointer-events: none;
+            color: #bd6f90;
+            opacity: 0.35;
+        }
+
+        .flor {
+            font-size: 100px;
+        }
+
+        .flor1 {
+            top: 5%;
+            left: 7%;
+            transform: rotate(-20deg);
+        }
+
+        .flor2 {
+            bottom: 5%;
+            right: 7%;
+            font-size: 120px;
+            transform: rotate(20deg);
+        }
+
+        .flor3 {
+            top: 15%;
+            right: 15%;
+            font-size: 55px;
+        }
+
+        .brilho {
+            font-size: 45px;
+            color: #b58a42;
+            opacity: 0.6;
+        }
+
+        .brilho1 {
+            top: 25%;
+            left: 23%;
+        }
+
+        .brilho2 {
+            bottom: 20%;
+            right: 25%;
+        }
+
+        .brilho3 {
+            bottom: 15%;
+            left: 15%;
+        }
+
+        .icone {
+            font-size: 65px;
+            opacity: 0.22;
+        }
+
+        .icone1 {
+            top: 48%;
+            left: 5%;
+        }
+
+        .icone2 {
+            top: 45%;
+            right: 6%;
+        }
+
+        .circulo {
+            position: absolute;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.45);
+            pointer-events: none;
+        }
+
+        .circulo1 {
+            width: 300px;
+            height: 300px;
+            top: -120px;
+            right: -80px;
+        }
+
+        .circulo2 {
+            width: 350px;
+            height: 350px;
+            bottom: -150px;
+            left: -100px;
+        }
+
+        /* Cartão de login */
+
+        .login-container {
+            width: 430px;
+            background: rgba(255, 255, 255, 0.96);
+            padding: 42px;
+            border-radius: 25px;
+            box-shadow: 0 15px 45px rgba(151, 77, 107, 0.20);
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            border: 2px solid #fff0f5;
+        }
+
+        .detalhe-superior {
+            width: 75px;
+            height: 4px;
+            background: linear-gradient(to right, #d58ba7, #c4a15a);
+            margin: 0 auto 25px;
+            border-radius: 10px;
+        }
+
+        .logo {
+            width: 105px;
+            height: 105px;
+            background: linear-gradient(145deg, #f9e5ed, #f4d1df);
+            border: 3px solid #ffffff;
+            box-shadow: 0 5px 15px rgba(180, 100, 135, 0.15);
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 18px;
+            font-size: 55px;
+            color: #a34f75;
+        }
+
+        h1 {
+            color: #b65f83;
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .subtitulo {
+            color: #927783;
+            font-size: 14px;
+            margin-bottom: 28px;
+            line-height: 1.6;
+        }
+
+        .linha-decorativa {
+            color: #c4a15a;
+            margin-bottom: 25px;
+            font-size: 18px;
+        }
+
+        /* Campos */
+
+        .campo {
+            text-align: left;
+            margin-bottom: 22px;
+        }
+
+        .campo label {
+            display: block;
+            color: #59434d;
+            font-weight: bold;
+            margin-bottom: 9px;
+            font-size: 14px;
+        }
+
+        .campo input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ead3dd;
+            border-radius: 10px;
+            outline: none;
+            font-size: 14px;
+            background-color: #fffafb;
+        }
+
+        .campo input:focus {
+            border-color: #cf82a1;
+            box-shadow: 0 0 8px rgba(207, 130, 161, 0.2);
+        }
+
+        /* Botão */
+
+        .botao {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, #d88eaa, #c46f91);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 8px;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            background: linear-gradient(135deg, #c97999, #ad587b);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(180, 90, 125, 0.2);
+        }
+
+        /* Rodapé */
+
+        .rodape {
+            color: #a17c8c;
+            font-size: 12px;
+            margin-top: 25px;
+            line-height: 1.7;
+        }
+
+        .rodape strong {
+            color: #b65f83;
+        }
+
+        .detalhe-inferior {
+            color: #c4a15a;
+            font-size: 18px;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 500px) {
+            .login-container {
+                width: 90%;
+                padding: 30px 22px;
+            }
+
+            .flor {
+                font-size: 55px;
+            }
+
+            .icone {
+                font-size: 40px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Flores e decoração -->
+    <div class="decoracao flor flor1">✿</div>
+    <div class="decoracao flor flor2">❀</div>
+    <div class="decoracao flor flor3">✾</div>
+
+    <!-- Brilhos -->
+    <div class="decoracao brilho brilho1">✧</div>
+    <div class="decoracao brilho brilho2">✦</div>
+    <div class="decoracao brilho brilho3">✧</div>
+
+    <!-- Ícones de beleza -->
+    <div class="decoracao icone icone1">♡</div>
+    <div class="decoracao icone icone2">✂</div>
+
+    <!-- Círculos decorativos -->
+    <div class="circulo circulo1"></div>
+    <div class="circulo circulo2"></div>
+
+    <!-- Cartão de login -->
+    <div class="login-container">
+
+        <div class="detalhe-superior"></div>
+
+        <div class="logo">♡</div>
+
+        <h1>Beauty Glam</h1>
+
+        <p class="subtitulo">
+            Seu espaço de beleza, cuidado e autoestima.
+        </p>
+
+        <div class="linha-decorativa">
+            ✧ ───────── ✧
+        </div>
+
+        <form action="pages/dashboard.html">
+
+            <div class="campo">
+                <label for="email">E-mail</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="usuario@email.com"
+                    required>
+            </div>
+
+            <div class="campo">
+                <label for="senha">Senha</label>
+
+                <input
+                    type="password"
+                    id="senha"
+                    name="senha"
+                    placeholder="Digite sua senha"
+                    required>
+            </div>
+
+            <button class="botao" type="submit">
+                Entrar
+            </button>
+
+        </form>
+
+        <p class="rodape">
+            <strong>BEAUTY GLAM</strong><br>
+            Beleza em cada detalhe, cuidado em cada momento.
+        </p>
+
+        <div class="detalhe-inferior">
+            ✿ ✧ ♡ ✧ ✿
+        </div>
+
+    </div>
+
+</body>
+
+</html>

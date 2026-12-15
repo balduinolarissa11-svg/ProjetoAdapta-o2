@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços | Beauty Glam</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+
+        <a class="marca" href="dashboard.html">
+            <img src="../assets/logo.svg" alt="Logo Beauty Glam">
+            <span>Beauty Glam</span>
+        </a>
+
+        <div class="usuario">
+            <span>Área de serviços</span>
+            <a href="../index.html">Sair</a>
+        </div>
+
+    </header>
+
+    <div class="layout">
+
+        <!-- Menu lateral -->
+        <aside class="menu-lateral">
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="clientes.html">Clientes</a>
+                <a class="ativo" href="produtos.html">Serviços</a>
+                <a href="estoque.html">Estoque</a>
+                <a href="financeiro.html">Financeiro</a>
+                <a href="sobre.html">Sobre</a>
+            </nav>
+
+        </aside>
+
+        <!-- Conteúdo principal -->
+        <main class="conteudo">
+
+            <div class="titulo-pagina">
+
+                <div>
+                    <h1>✿ Nossos Serviços</h1>
+                    <p>Conheça os serviços disponíveis no Beauty Glam.</p>
+                </div>
+
+                <a class="botao botao-principal link-botao" href="#carrinho">
+                    Ver seleção
+                </a>
+
+            </div>
+
+            <!-- Lista de serviços -->
+            <section class="grade-produtos">
+
+                <!-- Corte feminino -->
+                <article class="card produto-card">
+
+                    <img src="../assets/corte-feminino.jpg"
+                        alt="Tesoura e pente para corte de cabelo">
+
+                    <div class="produto-conteudo">
+
+                        <span class="produto-categoria">Cabelo</span>
+
+                        <h2>Corte feminino</h2>
+
+                        <p>Corte personalizado de acordo com o estilo da cliente.</p>
+
+                        <strong class="produto-preco">R$ 65,00</strong>
+
+                        <form class="produto-acoes" action="#carrinho">
+
+                            <label for="q1">Qtd.</label>
+                            <input id="q1" type="number" min="1" value="1">
+
+                            <button class="botao botao-principal" type="submit">
+                                Selecionar serviço
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </article>
+
+                <!-- Escova -->
+                <article class="card produto-card">
+
+                    <img src="../assets/escova.jpg"
+                        alt="Escova de cabelo e secador">
+
+                    <div class="produto-conteudo">
+
+                        <span class="produto-categoria">Cabelo</span>
+
+                        <h2>Escova</h2>
+
+                        <p>Finalização dos cabelos com escova e secador.</p>
+
+                        <strong class="produto-preco">R$ 45,00</strong>
+
+                        <form class="produto-acoes" action="#carrinho">
+
+                            <label for="q2">Qtd.</label>
+                            <input id="q2" type="number" min="1" value="1">
+
+                            <button class="botao botao-principal" type="submit">
+                                Selecionar serviço
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </article>
+
+                <!-- Coloração -->
+                <article class="card produto-card">
+
+                    <img src="../assets/coloracao.jpg"
+                        alt="Produtos utilizados para coloração capilar">
+
+                    <div class="produto-conteudo">
+
+                        <span class="produto-categoria">Cabelo</span>
+
+                        <h2>Coloração</h2>
+
+                        <p>Coloração para renovar o visual.</p>
+
+                        <strong class="produto-preco">R$ 180,00</strong>
+
+                        <form class="produto-acoes" action="#carrinho">
+
+                            <label for="q3">Qtd.</label>
+                            <input id="q3" type="number" min="1" value="1">
+
+                            <button class="botao botao-principal" type="submit">
+                                Selecionar serviço
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </article>
+
+                <!-- Manicure -->
+                <article class="card produto-card">
+
+                    <img src="../assets/manicure.jpg"
+                        alt="Mãos recebendo cuidados de manicure">
+
+                    <div class="produto-conteudo">
+
+                        <span class="produto-categoria">Unhas</span>
+
+                        <h2>Manicure</h2>
+
+                        <p>Cuidados e esmaltação das unhas das mãos.</p>
+
+                        <strong class="produto-preco">R$ 35,00</strong>
+
+                        <form class="produto-acoes" action="#carrinho">
+
+                            <label for="q4">Qtd.</label>
+                            <input id="q4" type="number" min="1" value="1">
+
+                            <button class="botao botao-principal" type="submit">
+                                Selecionar serviço
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </article>
+
+                <!-- Pedicure -->
+                <article class="card produto-card">
+
+                    <img src="../assets/pedicure.jpg"
+                        alt="Pés recebendo cuidados de pedicure">
+
+                    <div class="produto-conteudo">
+
+                        <span class="produto-categoria">Unhas</span>
+
+                        <h2>Pedicure</h2>
+
+                        <p>Cuidados e esmaltação das unhas dos pés.</p>
+
+                        <strong class="produto-preco">R$ 40,00</strong>
+
+                        <form class="produto-acoes" action="#carrinho">
+
+                            <label for="q5">Qtd.</label>
+                            <input id="q5" type="number" min="1" value="1">
+
+                            <button class="botao botao-principal" type="submit">
+                                Selecionar serviço
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </article>
+
+                <!-- Design de sobrancelha -->
+                <article class="card produto-card">
+
+                    <img src="../assets/design-sobrancelha.jpg"
+                        alt="Design e cuidado de sobrancelhas">
+
+                    <div class="produto-conteudo">
+
+                        <span class="produto-categoria">Sobrancelhas</span>
+
+                        <h2>Design de sobrancelha</h2>
+
+                        <p>Modelagem para valorizar o olhar.</p>
+
+                        <strong class="produto-preco">R$ 30,00</strong>
+
+                        <form class="produto-acoes" action="#carrinho">
+
+                            <label for="q6">Qtd.</label>
+                            <input id="q6" type="number" min="1" value="1">
+
+                            <button class="botao botao-principal" type="submit">
+                                Selecionar serviço
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- Resumo dos serviços -->
+            <section id="carrinho" class="card carrinho-resumo">
+
+                <div>
+                    <h2>♡ Resumo dos serviços</h2>
+
+                    <p>
+                        Área demonstrativa. Os dados não são salvos
+                        sem JavaScript ou back-end.
+                    </p>
+                </div>
+
+                <div class="carrinho-total">
+
+                    <span>Total de exemplo</span>
+
+                    <strong>R$ 0,00</strong>
+
+                    <button class="botao botao-principal" type="button">
+                        Solicitar agendamento
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
